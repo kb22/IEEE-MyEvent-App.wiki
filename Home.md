@@ -13,4 +13,4 @@ The app is fully functional with features as:
 5. The user stays logged in till he/she does not sign out. 
 6. The user can create an event.
 
-![[ICON]](https://github.com/kb22/IEEE-MyEvent-App/blob/master/app/src/main/res/drawable/icon2.png)
+[ICON]](https://github.com/kb22/IEEE-MyEvent-App/blob/master/app/src/main/res/drawable/icon2.png)
